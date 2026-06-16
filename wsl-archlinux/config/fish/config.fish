@@ -19,7 +19,7 @@ set -U __done_notification_urgency_level low
 export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 
-# set -gx PATH $HOME/Android/Sdk/ndk/26.1.10909125 $PATH
+# set -gx PATH /opt/android-ndk/ $PATH
 
 # Add ~/.local/bin to PATH
 if test -d ~/.local/bin
@@ -36,9 +36,9 @@ if test -d ~/.cargo/bin
 end
 
 # Add /opt/android-ndk/ to PATH
-if test -d /media/sdk-tools/SDK/ndk/25.1.8937393/
-    if not contains -- /media/sdk-tools/SDK/ndk/25.1.8937393/ $PATH
-        set -p PATH /media/sdk-tools/SDK/ndk/25.1.8937393/
+if test -d /opt/android-ndk/
+    if not contains -- /opt/android-ndk/ $PATH
+        set -p PATH /opt/android-ndk/
     end
 end
 

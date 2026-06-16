@@ -1,5 +1,8 @@
 ## FIRST LINE/ROW: Info & Status
 # First param ─┌
+
+scan_timeout = 100
+
 [username]
 format = " [╭─🙃$user]($style)@"
 style_user = "bold red"
