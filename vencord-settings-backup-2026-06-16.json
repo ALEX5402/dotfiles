@@ -5,9 +5,7 @@
         "useQuickCss": true,
         "themeLinks": [],
         "eagerPatches": false,
-        "enabledThemes": [
-            "system24.theme.css"
-        ],
+        "enabledThemes": [],
         "enableReactDevtools": false,
         "frameless": false,
         "transparent": false,
@@ -71,7 +69,14 @@
                 "enabled": false
             },
             "BetterFolders": {
-                "enabled": false
+                "enabled": true,
+                "sidebar": true,
+                "showFolderIcon": 1,
+                "keepIcons": false,
+                "closeAllHomeButton": false,
+                "closeAllFolders": false,
+                "forceOpen": false,
+                "sidebarAnim": true
             },
             "BetterGifAltText": {
                 "enabled": false
@@ -101,7 +106,7 @@
                 "enabled": false
             },
             "CallTimer": {
-                "enabled": false
+                "enabled": true
             },
             "CharacterCounter": {
                 "enabled": false
@@ -172,7 +177,8 @@
                 "enableStreamQualityBypass": true,
                 "enableEmojiBypass": true,
                 "transformEmojis": true,
-                "transformStickers": true
+                "transformStickers": true,
+                "transformCompoundSentence": false
             },
             "FakeProfileThemes": {
                 "enabled": false
@@ -190,10 +196,10 @@
                 "enabled": false
             },
             "FixSpotifyEmbeds": {
-                "enabled": false
+                "enabled": true
             },
             "FixYoutubeEmbeds": {
-                "enabled": false
+                "enabled": true
             },
             "ForceOwnerCrown": {
                 "enabled": false
@@ -235,7 +241,14 @@
                 "enabled": false
             },
             "ImageZoom": {
-                "enabled": false
+                "enabled": true,
+                "size": 457.1428571428571,
+                "zoom": 4.181818181818182,
+                "nearestNeighbour": false,
+                "square": false,
+                "invertScroll": true,
+                "zoomSpeed": 0.5,
+                "saveZoomValues": true
             },
             "ImplicitRelationships": {
                 "enabled": false
@@ -246,19 +259,18 @@
             "KeepCurrentChannel": {
                 "enabled": false
             },
-            "LastFMRichPresence": {
-                "enabled": false
-            },
             "LoadingQuotes": {
                 "enabled": false
             },
             "MemberCount": {
                 "enabled": true,
                 "memberList": true,
-                "toolTip": true
+                "toolTip": true,
+                "voiceActivity": true
             },
             "MentionAvatars": {
-                "enabled": false
+                "enabled": true,
+                "showAtSymbol": true
             },
             "MessageClickActions": {
                 "enabled": false
@@ -352,13 +364,15 @@
                 "enabled": false
             },
             "PictureInPicture": {
-                "enabled": false
+                "enabled": true
             },
             "PinDMs": {
                 "enabled": true,
                 "userBasedCategoryList": {
                     "803060151082418217": []
-                }
+                },
+                "canCollapseDmSection": false,
+                "pinOrder": 0
             },
             "PlainFolderIcon": {
                 "enabled": false
@@ -409,7 +423,8 @@
                 "enabled": false
             },
             "SendTimestamps": {
-                "enabled": true
+                "enabled": true,
+                "replaceMessageContents": true
             },
             "ServerInfo": {
                 "enabled": false
@@ -427,7 +442,9 @@
                 "enabled": false
             },
             "ShowHiddenChannels": {
-                "enabled": false
+                "enabled": true,
+                "showMode": 0,
+                "hideUnreads": true
             },
             "ShowHiddenThings": {
                 "enabled": true,
@@ -445,7 +462,9 @@
                 "enabled": false
             },
             "SilentTyping": {
-                "enabled": true
+                "enabled": true,
+                "isEnabled": true,
+                "showIcon": false
             },
             "SortFriendRequests": {
                 "enabled": false
@@ -478,7 +497,8 @@
                 "enabled": false
             },
             "Translate": {
-                "enabled": true
+                "enabled": true,
+                "autoTranslate": false
             },
             "TypingIndicator": {
                 "enabled": false
@@ -523,7 +543,8 @@
                 "enabled": false
             },
             "ViewRaw": {
-                "enabled": true
+                "enabled": true,
+                "clickMethod": "Left"
             },
             "VoiceDownload": {
                 "enabled": true
@@ -562,6 +583,9 @@
             },
             "SupportHelper": {
                 "enabled": true
+            },
+            "MusicRichPresence": {
+                "enabled": false
             }
         },
         "uiElements": {
@@ -578,7 +602,7 @@
             "authenticated": false,
             "url": "https://api.vencord.dev/",
             "settingsSync": false,
-            "settingsSyncVersion": 1780657656622
+            "settingsSyncVersion": 1786560364472
         }
     },
     "quickCss": ""

@@ -1,0 +1,62 @@
+[Global plugin config]
+manageProfile=false
+
+[SSH Config][aurchlinux]
+hostname=aur.archlinux.org
+identifier=aurchlinux
+importedFromSshConfig=true
+port=22
+profileName=
+sshkey=~/.ssh/gitlab
+useSshConfig=true
+username=aur
+
+[SSH Config][freevps]
+hostname=88.222.213.240
+identifier=freevps
+importedFromSshConfig=true
+port=22
+profileName=Built-in
+sshkey=~/.ssh/freevps
+useSshConfig=true
+username=coolify
+
+[SSH Config][gitgay]
+hostname=git.gay
+identifier=gitgay
+importedFromSshConfig=true
+port=22
+profileName=Built-in
+sshkey=~/.ssh/gitgay
+useSshConfig=true
+username=git
+
+[SSH Config][github.alex5402]
+hostname=github.com
+identifier=github.alex5402
+importedFromSshConfig=true
+port=22
+profileName=Built-in
+sshkey=~/.ssh/alex5402-github
+useSshConfig=true
+username=git
+
+[SSH Config][gitlab]
+hostname=gitlab.com
+identifier=gitlab
+importedFromSshConfig=true
+port=22
+profileName=Built-in
+sshkey=~/.ssh/gitlab
+useSshConfig=true
+username=git
+
+[SSH Config][segfault]
+hostname=adm.segfault.net
+identifier=segfault
+importedFromSshConfig=true
+port=22
+profileName=Built-in
+sshkey=~/.ssh/adm-segfault
+useSshConfig=true
+username=root
