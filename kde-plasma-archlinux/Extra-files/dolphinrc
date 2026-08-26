@@ -4,7 +4,7 @@ MenuBar=Disabled
 ShowCopyMoveMenu=true
 
 [DetailsMode]
-IconSize=22
+IconSize=48
 PreviewSize=32
 RightPadding=82
 

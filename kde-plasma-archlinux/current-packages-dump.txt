@@ -1,3 +1,4 @@
+64gram-desktop-bin
 9router-bin
 accountsservice
 alsa-firmware
@@ -67,6 +68,7 @@ fastfetch
 ffmpegthumbnailer
 ffmpegthumbs
 filezilla
+firefox
 firewalld
 fish
 freebuff-bin
