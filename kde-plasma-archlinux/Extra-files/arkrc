@@ -4,7 +4,7 @@ ShowSidebar=true
 
 [MainWindow]
 StatusBar=Disabled
-splitterSizes=790,83
+splitterSizes=544,158
 
 [Viewer]
 StatusBar=Disabled

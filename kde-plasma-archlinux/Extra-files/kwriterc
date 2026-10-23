@@ -8,7 +8,7 @@ Show Tab Bar=true
 Show Url Nav Bar=false
 
 [MainWindow]
-1920x1080 screen: Height=497
-1920x1080 screen: Width=1033
-2 screens: Height=615
-2 screens: Width=705
+1920x1080 screen: Height=671
+1920x1080 screen: Width=973
+2 screens: Height=733
+2 screens: Width=792

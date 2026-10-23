@@ -9,8 +9,8 @@ Show Tab Bar=true
 Show Url Nav Bar=true
 
 [MainWindow]
-2 screens: Height=706
-2 screens: Width=853
+2 screens: Height=702
+2 screens: Width=1066
 
 [filetree]
 editShade=30,78,103

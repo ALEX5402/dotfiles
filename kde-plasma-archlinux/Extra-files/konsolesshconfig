@@ -60,3 +60,13 @@ profileName=Built-in
 sshkey=~/.ssh/adm-segfault
 useSshConfig=true
 username=root
+
+[SSH Config][sojo-1core]
+hostname=130.210.17.209
+identifier=sojo-1core
+importedFromSshConfig=true
+port=22
+profileName=Built-in
+sshkey=~/.ssh/sojo-1core-new
+useSshConfig=true
+username=ubuntu

@@ -78,7 +78,7 @@ function gitset --description "Set github username and ssh key based on repo rem
         end
 
         # Get the remote origin URL
-        set -l remote_url (git remote get-url origin 2>/dev/null)
+        # set -l remote_url (git remote get-url origin 2>/dev/null)
 
         # If there is no remote origin (e.g., newly initialized empty repo)
         if test -z "$remote_url"
@@ -312,7 +312,6 @@ function play-music --description "Play audio/video files from a directory, opti
     end
 end
 
-
 ## port forward setup 😜
 function port-forward
     if test (count $argv) -eq 0
@@ -433,7 +432,7 @@ alias catt 'bat --style header --style snip --style changes --style header'
 if not test -x /usr/bin/yay; and test -x /usr/bin/paru
     alias yay 'paru'
 end
-
+alias vencord 'sh -c "$(curl -sS https://vencord.dev/install.sh)"'
 ## setup icat
 alias icat="kitten icat"
 
@@ -746,3 +745,8 @@ export FZF_CTRL_T_OPTS="--preview '$show_file_or_dir_preview'"
 # tabtab source for electron-forge package
 # uninstall by removing these lines or running `tabtab uninstall electron-forge`
 [ -f /home/alex/.npm/_npx/6913fdfd1ea7a741/node_modules/tabtab/.completions/electron-forge.fish ]; and . /home/alex/.npm/_npx/6913fdfd1ea7a741/node_modules/tabtab/.completions/electron-forge.fish
+
+# Claude Code custom API integration
+set -gx PATH "$HOME/.local/bin" $PATH
+set -gx ANTHROPIC_BASE_URL "http://127.0.0.1:18080"
+set -gx ANTHROPIC_API_KEY "rahulishero"
