@@ -10,9 +10,9 @@
         "frameless": false,
         "transparent": false,
         "winCtrlQ": false,
-        "windowsMaterial": "none",
+        "windowsMaterial": "acrylic",
         "disableMinSize": false,
-        "winNativeTitleBar": false,
+        "nativeTitleBar": false,
         "plugins": {
             "ChatInputButtonAPI": {
                 "enabled": true
@@ -50,6 +50,9 @@
             "AccountPanelServerProfile": {
                 "enabled": false
             },
+            "AddAttachments": {
+                "enabled": false
+            },
             "AlwaysAnimate": {
                 "enabled": false
             },
@@ -62,11 +65,8 @@
             "AnonymiseFileNames": {
                 "enabled": false
             },
-            "AppleMusicRichPresence": {
-                "enabled": false
-            },
             "AutoDNDWhilePlaying": {
-                "enabled": false
+                "enabled": true
             },
             "BetterFolders": {
                 "enabled": true,
@@ -76,13 +76,15 @@
                 "closeAllHomeButton": false,
                 "closeAllFolders": false,
                 "forceOpen": false,
+                "closeServerFolder": false,
+                "closeOthers": false,
                 "sidebarAnim": true
             },
             "BetterGifAltText": {
-                "enabled": false
+                "enabled": true
             },
             "BetterGifPicker": {
-                "enabled": false
+                "enabled": true
             },
             "BetterRoleContext": {
                 "enabled": false
@@ -94,16 +96,20 @@
                 "enabled": false
             },
             "BetterSettings": {
-                "enabled": false
+                "enabled": true,
+                "disableFade": true,
+                "eagerLoad": true,
+                "organizeMenu": true
             },
             "BetterUploadButton": {
-                "enabled": false
+                "enabled": true
             },
             "BiggerStreamPreview": {
-                "enabled": false
+                "enabled": true
             },
             "BlurNSFW": {
-                "enabled": false
+                "enabled": true,
+                "blurAmount": 10
             },
             "CallTimer": {
                 "enabled": true
@@ -112,7 +118,7 @@
                 "enabled": false
             },
             "ClearURLs": {
-                "enabled": false
+                "enabled": true
             },
             "ClientTheme": {
                 "enabled": false
@@ -136,7 +142,7 @@
                 "enabled": false
             },
             "CopyUserURLs": {
-                "enabled": false
+                "enabled": true
             },
             "CrashHandler": {
                 "enabled": true
@@ -156,6 +162,9 @@
             "Decor": {
                 "enabled": false
             },
+            "DirectFileDownload": {
+                "enabled": false
+            },
             "DisableCallIdle": {
                 "enabled": false
             },
@@ -163,9 +172,6 @@
                 "enabled": false
             },
             "Experiments": {
-                "enabled": false
-            },
-            "ExpressionCloner": {
                 "enabled": false
             },
             "F8Break": {
@@ -177,16 +183,12 @@
                 "enableStreamQualityBypass": true,
                 "enableEmojiBypass": true,
                 "transformEmojis": true,
-                "transformStickers": true,
-                "transformCompoundSentence": false
+                "transformStickers": true
             },
             "FakeProfileThemes": {
                 "enabled": false
             },
             "FavoriteEmojiFirst": {
-                "enabled": false
-            },
-            "FavoriteGifSearch": {
                 "enabled": false
             },
             "FixCodeblockGap": {
@@ -207,9 +209,6 @@
             "FriendInvites": {
                 "enabled": false
             },
-            "FriendsSince": {
-                "enabled": false
-            },
             "FullSearchContext": {
                 "enabled": false
             },
@@ -220,10 +219,14 @@
                 "enabled": false
             },
             "GifPaste": {
-                "enabled": true
+                "enabled": false
+            },
+            "GifProviderSwitcher": {
+                "enabled": true,
+                "provider": "tenor"
             },
             "GreetStickerPicker": {
-                "enabled": false
+                "enabled": true
             },
             "HideMedia": {
                 "enabled": false
@@ -241,19 +244,16 @@
                 "enabled": false
             },
             "ImageZoom": {
-                "enabled": true,
-                "size": 457.1428571428571,
-                "zoom": 4.181818181818182,
-                "nearestNeighbour": false,
-                "square": false,
-                "invertScroll": true,
-                "zoomSpeed": 0.5,
-                "saveZoomValues": true
+                "enabled": false
             },
             "ImplicitRelationships": {
                 "enabled": false
             },
             "IrcColors": {
+                "enabled": true,
+                "memberListColors": true
+            },
+            "JumpToTop": {
                 "enabled": false
             },
             "KeepCurrentChannel": {
@@ -269,8 +269,7 @@
                 "voiceActivity": true
             },
             "MentionAvatars": {
-                "enabled": true,
-                "showAtSymbol": true
+                "enabled": true
             },
             "MessageClickActions": {
                 "enabled": false
@@ -285,7 +284,22 @@
                 "enabled": false
             },
             "MoreQuickReactions": {
-                "enabled": false
+                "enabled": true
+            },
+            "MusicRichPresence": {
+                "enabled": false,
+                "scrobblerBackend": "lastfm",
+                "shareUsername": false,
+                "clickableLinks": true,
+                "hideWithSpotify": true,
+                "hideWithActivity": false,
+                "statusName": "some music",
+                "statusDisplayType": "artist",
+                "nameFormat": "status-name",
+                "useListeningStatus": false,
+                "missingArt": "logo",
+                "showLogo": true,
+                "showAlbumCover": true
             },
             "MutualGroupDMs": {
                 "enabled": false
@@ -300,10 +314,10 @@
                 "enabled": false
             },
             "NoF1": {
-                "enabled": false
+                "enabled": true
             },
             "NoMaskedUrlPaste": {
-                "enabled": false
+                "enabled": true
             },
             "NoMiddleClickPaste": {
                 "enabled": false
@@ -330,14 +344,13 @@
                 "enabled": false
             },
             "NoTypingAnimation": {
-                "enabled": true
+                "enabled": false
             },
             "NoUnblockToJump": {
                 "enabled": false
             },
             "NotificationVolume": {
-                "enabled": true,
-                "notificationVolume": 100
+                "enabled": false
             },
             "OnePingPerDM": {
                 "enabled": false
@@ -364,15 +377,10 @@
                 "enabled": false
             },
             "PictureInPicture": {
-                "enabled": true
+                "enabled": false
             },
             "PinDMs": {
-                "enabled": true,
-                "userBasedCategoryList": {
-                    "803060151082418217": []
-                },
-                "canCollapseDmSection": false,
-                "pinOrder": 0
+                "enabled": false
             },
             "PlainFolderIcon": {
                 "enabled": false
@@ -387,7 +395,7 @@
                 "enabled": true
             },
             "QuickReply": {
-                "enabled": true
+                "enabled": false
             },
             "ReactErrorDecoder": {
                 "enabled": false
@@ -419,12 +427,8 @@
             "SecretRingToneEnabler": {
                 "enabled": false
             },
-            "Summaries": {
-                "enabled": false
-            },
             "SendTimestamps": {
-                "enabled": true,
-                "replaceMessageContents": true
+                "enabled": false
             },
             "ServerInfo": {
                 "enabled": false
@@ -442,29 +446,22 @@
                 "enabled": false
             },
             "ShowHiddenChannels": {
-                "enabled": true,
-                "showMode": 0,
-                "hideUnreads": true
+                "enabled": false
             },
             "ShowHiddenThings": {
-                "enabled": true,
-                "showTimeouts": true,
-                "showInvitesPaused": true,
-                "showModView": true
+                "enabled": false
             },
             "ShowMeYourName": {
                 "enabled": false
             },
             "ShowTimeoutDuration": {
-                "enabled": true
+                "enabled": false
             },
             "SilentMessageToggle": {
                 "enabled": false
             },
             "SilentTyping": {
-                "enabled": true,
-                "isEnabled": true,
-                "showIcon": false
+                "enabled": false
             },
             "SortFriendRequests": {
                 "enabled": false
@@ -497,8 +494,7 @@
                 "enabled": false
             },
             "Translate": {
-                "enabled": true,
-                "autoTranslate": false
+                "enabled": true
             },
             "TypingIndicator": {
                 "enabled": false
@@ -528,23 +524,22 @@
                 "enabled": false
             },
             "ValidUser": {
-                "enabled": true
+                "enabled": false
             },
             "VoiceChatDoubleClick": {
-                "enabled": false
+                "enabled": true
             },
             "VcNarrator": {
                 "enabled": false
             },
             "VencordToolbox": {
-                "enabled": true
+                "enabled": false
             },
             "ViewIcons": {
                 "enabled": false
             },
             "ViewRaw": {
-                "enabled": true,
-                "clickMethod": "Left"
+                "enabled": false
             },
             "VoiceDownload": {
                 "enabled": true
@@ -556,12 +551,10 @@
                 "enabled": true
             },
             "WhoReacted": {
-                "enabled": false
+                "enabled": true
             },
             "XSOverlay": {
-                "enabled": true,
-                "webSocketPort": 42070,
-                "botNotifications": false
+                "enabled": false
             },
             "YoutubeAdblock": {
                 "enabled": true
@@ -581,11 +574,23 @@
             "ConcatenatedComponentExtractor": {
                 "enabled": true
             },
+            "ContextMenuAPI": {
+                "enabled": true
+            },
+            "FixDiscordCss": {
+                "enabled": true
+            },
+            "NoticesAPI": {
+                "enabled": true
+            },
             "SupportHelper": {
                 "enabled": true
             },
-            "MusicRichPresence": {
+            "ExpressionManager": {
                 "enabled": false
+            },
+            "BetterYouTubeEmbeds": {
+                "enabled": true
             }
         },
         "uiElements": {
@@ -602,7 +607,7 @@
             "authenticated": false,
             "url": "https://api.vencord.dev/",
             "settingsSync": false,
-            "settingsSyncVersion": 1786560364472
+            "settingsSyncVersion": 1795278424666
         }
     },
     "quickCss": ""
