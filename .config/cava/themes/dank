@@ -2,10 +2,10 @@
 ; wallpaper/theme change by `dms matugen generate`. Do not edit manually;
 ; edit the template at ~/.config/matugen/templates/cava-theme instead.
 [color]
-background = '#12140d'
-foreground = '#e3e3d7'
+background = '#101510'
+foreground = '#dfe4dc'
 gradient = 1
-gradient_color_1 = '#a1d0c7'
-gradient_color_2 = '#c3caaa'
-gradient_color_3 = '#b9cf83'
-gradient_color_4 = '#3c4d0e'
+gradient_color_1 = '#a2ced8'
+gradient_color_2 = '#b7ccb7'
+gradient_color_3 = '#99d4a3'
+gradient_color_4 = '#18512b'

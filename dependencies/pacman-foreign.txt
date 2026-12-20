@@ -2,5 +2,5 @@
 appimagelauncher
 beautysolar-icon-theme
 catppuccin-gtk-theme-mocha
-dux-qt-runtime
+freebuff-bin
 ytm-rs-bin

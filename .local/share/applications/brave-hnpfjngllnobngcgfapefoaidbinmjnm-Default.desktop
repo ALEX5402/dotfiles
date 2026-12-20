@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Type=Application
+Name=WhatsApp Web
+Exec=/opt/brave-origin-bin/brave-origin --profile-directory=Default --app-id=hnpfjngllnobngcgfapefoaidbinmjnm
+Icon=__HOME__/.local/share/icons/hicolor/512x512/apps/brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default.png
+StartupWMClass=brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default

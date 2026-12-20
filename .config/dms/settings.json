@@ -318,6 +318,7 @@
       "spacing": 6,
       "itemSpacing": 6,
       "margin": 8,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -884,5 +885,6 @@
   "dankLauncherV2BorderThickness": 2,
   "dankLauncherV2BorderColor": "primary",
   "powerMenuGridLayout": false,
-  "wallpaperBackgroundColorMode": "black"
+  "wallpaperBackgroundColorMode": "black",
+  "updaterUseCustomCommand": false
 }

@@ -62,6 +62,7 @@ fastfetch
 firewall-applet
 firewalld
 fish
+freebuff-bin
 git
 glances
 gnome-keyring
@@ -93,7 +94,6 @@ jq
 kate
 kimageformats
 kitty
-lazygit
 less
 libdvdcss
 libgsf

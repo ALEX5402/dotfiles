@@ -3,6 +3,10 @@ ShowFullPathInTitlebar=true
 Version=202
 ViewPropsTimestamp=2026,12,18,11,39,45.679
 
+[IconsMode]
+IconSize=48
+PreviewSize=48
+
 [KFileDialog Settings]
 Places Icons Auto-resize=false
 Places Icons Static Size=22
