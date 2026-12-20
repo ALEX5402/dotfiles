@@ -1,0 +1,11 @@
+[Unit]
+Description=Sync DMS font/icon choices to GTK, Qt and KDE configs
+After=default.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.config/hypr/font-icon-sync.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

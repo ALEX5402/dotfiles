@@ -1,0 +1,2 @@
+# Secrets — never commit (API keys, tokens, gitset emails/signing keys)
+secrets.fish

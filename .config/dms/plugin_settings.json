@@ -1,0 +1,18 @@
+{
+  "calculator": {
+    "enabled": true,
+    "trigger": "",
+    "noTrigger": true,
+    "persistHistoryOnFile": true,
+    "calcEngine": "default"
+  },
+  "hydeFx": {
+    "enabled": true,
+    "animation": "01-default",
+    "syncOnStart": true,
+    "shader": "disable",
+    "notificationsEnabled": false,
+    "overviewBlur": true,
+    "shadersEnabled": true
+  }
+}

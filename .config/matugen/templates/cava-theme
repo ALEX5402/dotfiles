@@ -1,0 +1,11 @@
+; DMS/matugen-generated CAVA theme (wallpaper colors) — regenerated on
+; wallpaper/theme change by `dms matugen generate`. Do not edit manually;
+; edit the template at ~/.config/matugen/templates/cava-theme instead.
+[color]
+background = '{{colors.background.default.hex}}'
+foreground = '{{colors.on_surface.default.hex}}'
+gradient = 1
+gradient_color_1 = '{{colors.tertiary.default.hex}}'
+gradient_color_2 = '{{colors.secondary.default.hex}}'
+gradient_color_3 = '{{colors.primary.default.hex}}'
+gradient_color_4 = '{{colors.primary_container.default.hex}}'

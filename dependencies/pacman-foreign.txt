@@ -1,0 +1,6 @@
+# Foreign/AUR packages (pacman -Qqm), install manually.
+appimagelauncher
+beautysolar-icon-theme
+catppuccin-gtk-theme-mocha
+dux-qt-runtime
+ytm-rs-bin

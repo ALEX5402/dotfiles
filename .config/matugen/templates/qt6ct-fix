@@ -1,0 +1,4 @@
+# Placeholder template: exists only so matugen runs qt6ct-fix.sh as a
+# post_hook on every wallpaper/theme regeneration. Output is a stamp
+# file; the hook is the point. See ~/.config/hypr/qt6ct-fix.sh.
+qt6ct-fix

@@ -1,0 +1,26 @@
+[General]
+LastUsedVersion=210800
+
+[MainWindow]
+MenuBar=Disabled
+
+[Recent Files]
+File1[$e]=$HOME/Pictures/wallpapers/9WuOKrV.png
+File2[$e]=$HOME/Pictures/wallpapers/240725_20h13m49s_screenshot.png
+File3[$e]=$HOME/Pictures/wallpapers/240725_20h14m50s_screenshot.png
+File4[$e]=$HOME/Pictures/wallpapers/240725_20h15m03s_screenshot.png
+File5[$e]=$HOME/.Xresources
+File6[$e]=$HOME/.config/fastfetch/pngs/34337a07a142a9dbcef96365a4761ac5796da686.png
+File7[$e]=$HOME/Downloads/astronaut/background.png
+File8[$e]=$HOME/Downloads/240725_20h20m46s_screenshot.png
+Name1[$e]=9WuOKrV.png
+Name2[$e]=240725_20h13m49s_screenshot.png
+Name3[$e]=240725_20h14m50s_screenshot.png
+Name4[$e]=240725_20h15m03s_screenshot.png
+Name5[$e]=.Xresources
+Name6[$e]=34337a07a142a9dbcef96365a4761ac5796da686.png
+Name7[$e]=background.png
+Name8[$e]=240725_20h20m46s_screenshot.png
+
+[SideBar]
+InformationSplitterSizes=208,245

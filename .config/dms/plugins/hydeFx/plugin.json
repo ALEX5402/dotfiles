@@ -1,0 +1,22 @@
+{
+    "id": "hydeFx",
+    "name": "HyDE FX",
+    "description": "Screen shaders and HyDE animation presets for Hyprland (shader.sh / animation.sh in ~/.config/hypr)",
+    "version": "1.0.0",
+    "author": "local",
+    "icon": "auto_awesome",
+    "type": "composite",
+    "capabilities": ["daemon"],
+    "components": {
+        "daemon": "./HydefxDaemon.qml"
+    },
+    "settings": "./HydefxSettings.qml",
+    "requires_dms": ">=1.4.0",
+    "requires": ["dms"],
+    "permissions": [
+        "settings_read",
+        "settings_write",
+        "shell_execute",
+        "process"
+    ]
+}

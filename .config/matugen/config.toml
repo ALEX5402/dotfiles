@@ -1,0 +1,12 @@
+[config]
+
+[templates.cava]
+input_path = '__HOME__/.config/matugen/templates/cava-theme'
+output_path = '__HOME__/.config/cava/themes/dank'
+post_hook = '__HOME__/.config/niri/cava-restart.sh'
+
+
+[templates.qt6ctfix]
+input_path = '__HOME__/.config/matugen/templates/qt6ct-fix'
+output_path = '__HOME__/.cache/qt6ct-fix.stamp'
+post_hook = '__HOME__/.config/hypr/qt6ct-fix.sh'

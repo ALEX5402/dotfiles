@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=YT Music
+GenericName=Music Player
+Comment=Native YouTube Music client
+Exec=ytm-rs %u
+Icon=__HOME__/.local/share/ytm-rs/icons/gear.png
+X-ytm-rs-Icon-Copy=true
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=youtube;music;player;
+StartupWMClass=ytm-rs
+MimeType=x-scheme-handler/ytm-rs;
