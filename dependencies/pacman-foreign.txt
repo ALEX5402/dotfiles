@@ -1,6 +1,8 @@
 # Foreign/AUR packages (pacman -Qqm), install manually.
+antigravity-ide-bin
 appimagelauncher
 beautysolar-icon-theme
 catppuccin-gtk-theme-mocha
 freebuff-bin
+freellmapi-desktop-bin
 ytm-rs-bin

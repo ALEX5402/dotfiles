@@ -7,6 +7,7 @@ alsa-utils
 amd-ucode
 android-studio
 android-tools
+antigravity-ide-bin
 appimagelauncher
 archlinux-xdg-menu
 ark
@@ -63,6 +64,7 @@ firewall-applet
 firewalld
 fish
 freebuff-bin
+freellmapi-desktop-bin
 git
 glances
 gnome-keyring

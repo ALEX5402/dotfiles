@@ -780,7 +780,7 @@ alias wayshere 'sudo mount --bind ~/Androidshere ~/.local/share/waydroid/data/me
 alias waystart 'waydroid show-full-ui'
 alias fish-reload 'source ~/.config/fish/config.fish'
 alias ipinfo 'curl ipinfo.io'
-alias opencode 'opencode --standalone'
+alias opencode-s 'opencode --standalone'
 # git stuff
 
 alias pull 'git pull origin $(git rev-parse --abbrev-ref HEAD)'

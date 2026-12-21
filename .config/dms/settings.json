@@ -694,7 +694,7 @@
     {
       "id": "lock_date",
       "widgetType": "lockDate",
-      "enabled": false,
+      "enabled": true,
       "config": {
         "displayPreferences": [
           "all"
@@ -784,7 +784,7 @@
     {
       "id": "lock_date",
       "widgetType": "lockDate",
-      "enabled": false,
+      "enabled": true,
       "config": {
         "displayPreferences": [
           "all"
@@ -873,7 +873,7 @@
   "iconThemeDark": "BeautySolar",
   "iconThemePerMode": false,
   "iconFolderRecolor": true,
-  "fontFamily": "Noto Sans Mayan Numerals",
+  "fontFamily": "JetBrainsMono Nerd Font",
   "settingsWindowLayout": "integrated",
   "matugenTemplateNiri": false,
   "matugenTemplateAlacritty": false,
@@ -886,5 +886,11 @@
   "dankLauncherV2BorderColor": "primary",
   "powerMenuGridLayout": false,
   "wallpaperBackgroundColorMode": "black",
-  "updaterUseCustomCommand": false
+  "updaterUseCustomCommand": false,
+  "lockScreenFontFamily": "JetBrainsMono Nerd Font",
+  "dashOptions": {},
+  "monoFontFamily": "Monospace",
+  "displayFontFamily": "JetBrainsMono NF",
+  "darkSurfaceStyle": "black",
+  "matugenSmartMode": false
 }

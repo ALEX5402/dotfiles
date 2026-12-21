@@ -46,6 +46,7 @@ text/x-c++src=org.kde.kate.desktop
 text/x-csrc=org.kde.kate.desktop
 text/x-python=org.kde.kate.desktop
 text/x-shellscript=org.kde.kate.desktop
+x-scheme-handler/mailto=brave-origin.desktop
 
 [Added Associations]
 x-scheme-handler/http=userapp-Waterfox-JBKD03.desktop;
