@@ -110,18 +110,6 @@
    </metadata>
   </info>
  </bookmark>
- <bookmark href="trash:/">
-  <title>Trash</title>
-  <info>
-   <metadata owner="http://freedesktop.org">
-    <bookmark:icon name="user-trash"/>
-   </metadata>
-   <metadata owner="http://www.kde.org">
-    <ID>1797407138/5</ID>
-    <isSystemItem>true</isSystemItem>
-   </metadata>
-  </info>
- </bookmark>
  <bookmark href="timeline:/today">
   <title>Modified Today</title>
   <info>
@@ -194,6 +182,17 @@
    </metadata>
   </info>
  </separator>
+ <bookmark href="file:///media/128GB-v1/Workspace-2">
+  <title>Workspace-2</title>
+  <info>
+   <metadata owner="http://freedesktop.org">
+    <bookmark:icon name="inode-directory"/>
+   </metadata>
+   <metadata owner="http://www.kde.org">
+    <ID>1797849106/0</ID>
+   </metadata>
+  </info>
+ </bookmark>
  <bookmark href="file://__HOME__/temp">
   <title>temp</title>
   <info>
@@ -202,6 +201,18 @@
    </metadata>
    <metadata owner="http://www.kde.org">
     <ID>1797664368/0</ID>
+   </metadata>
+  </info>
+ </bookmark>
+ <bookmark href="trash:/">
+  <title>Trash</title>
+  <info>
+   <metadata owner="http://freedesktop.org">
+    <bookmark:icon name="user-trash"/>
+   </metadata>
+   <metadata owner="http://www.kde.org">
+    <ID>1797407138/5</ID>
+    <isSystemItem>true</isSystemItem>
    </metadata>
   </info>
  </bookmark>

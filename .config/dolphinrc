@@ -1,3 +1,6 @@
+[ContextMenu]
+ShowCopyMoveMenu=true
+
 [General]
 ShowFullPathInTitlebar=true
 Version=202

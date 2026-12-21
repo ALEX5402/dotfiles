@@ -397,7 +397,7 @@ function upload-buzz --description "Upload files to BuzzHeavier via buzzuploader
     # Locate buzzuploader.py ($BUZZUPLOADER_PY overrides the default paths)
     set -l script $BUZZUPLOADER_PY
     if test -z "$script"
-        for candidate in ~/temp/buzzuploader/buzzuploader.py ~/.local/bin/buzzuploader.py
+        for candidate in ~/.config/fish/buzzuploader.py ~/.local/bin/buzzuploader.py
             if test -f "$candidate"
                 set script "$candidate"
                 break
