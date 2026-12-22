@@ -7,7 +7,7 @@ alsa-utils
 amd-ucode
 android-studio
 android-tools
-antigravity-ide-bin
+antigravity-ide
 appimagelauncher
 archlinux-xdg-menu
 ark
@@ -136,6 +136,7 @@ ntp
 obs-studio
 obs-vaapi
 openai-codex
+openchamber-arch-bin
 opencode
 openssh
 os-prober
@@ -155,6 +156,7 @@ python
 python-defusedxml
 python-jinja
 python-packaging
+qemu-base
 qt5ct
 qt6ct
 rebuild-detector
@@ -163,6 +165,8 @@ rsync
 rtkit
 s-nail
 satty
+sbctl
+sbsigntools
 sg3_utils
 slurp
 smartmontools

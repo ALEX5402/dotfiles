@@ -888,7 +888,67 @@
   "wallpaperBackgroundColorMode": "black",
   "updaterUseCustomCommand": false,
   "lockScreenFontFamily": "JetBrainsMono Nerd Font",
-  "dashOptions": {},
+  "dashOptions": {
+    "weather": {
+      "widgets": [
+        {
+          "id": "conditions",
+          "w": 2,
+          "h": 2,
+          "tone": "primary",
+          "city": false
+        },
+        {
+          "id": "readings",
+          "w": 2,
+          "h": 2,
+          "tone": ""
+        },
+        {
+          "id": "hourly",
+          "w": 4,
+          "h": 2,
+          "forecast": "chart"
+        },
+        {
+          "id": "daily",
+          "w": 4,
+          "h": 2,
+          "forecast": "chart"
+        },
+        {
+          "id": "wind",
+          "w": 1,
+          "h": 2,
+          "graphics": true,
+          "tone": ""
+        },
+        {
+          "id": "humidity",
+          "w": 1,
+          "h": 2,
+          "graphics": true,
+          "tone": ""
+        },
+        {
+          "id": "sun",
+          "w": 1,
+          "h": 2,
+          "tone": ""
+        },
+        {
+          "id": "precipitation",
+          "w": 1,
+          "h": 2,
+          "graphics": true,
+          "tone": ""
+        }
+      ]
+    },
+    "wellbeing": {
+      "panelRows": 5
+    }
+  },
   "monoFontFamily": "Monospace",
   "displayFontFamily": "JetBrainsMono NF",
   "darkSurfaceStyle": "black",

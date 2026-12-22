@@ -5,22 +5,26 @@ LastUsedVersion=210800
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=$HOME/Pictures/wallpapers/9WuOKrV.png
-File2[$e]=$HOME/Pictures/wallpapers/240725_20h13m49s_screenshot.png
-File3[$e]=$HOME/Pictures/wallpapers/240725_20h14m50s_screenshot.png
-File4[$e]=$HOME/Pictures/wallpapers/240725_20h15m03s_screenshot.png
-File5[$e]=$HOME/.Xresources
-File6[$e]=$HOME/.config/fastfetch/pngs/34337a07a142a9dbcef96365a4761ac5796da686.png
-File7[$e]=$HOME/Downloads/astronaut/background.png
-File8[$e]=$HOME/Downloads/240725_20h20m46s_screenshot.png
-Name1[$e]=9WuOKrV.png
-Name2[$e]=240725_20h13m49s_screenshot.png
-Name3[$e]=240725_20h14m50s_screenshot.png
-Name4[$e]=240725_20h15m03s_screenshot.png
-Name5[$e]=.Xresources
-Name6[$e]=34337a07a142a9dbcef96365a4761ac5796da686.png
-Name7[$e]=background.png
-Name8[$e]=240725_20h20m46s_screenshot.png
+File1[$e]=$HOME/.Xresources
+File10[$e]=/media/128GB-v1/Workspace-2/infinity-v4/temegram-video-bridge/OpenStream-player/screenshots/search.jpg
+File2[$e]=$HOME/.config/fastfetch/pngs/34337a07a142a9dbcef96365a4761ac5796da686.png
+File3[$e]=$HOME/Downloads/astronaut/background.png
+File4[$e]=$HOME/Downloads/240725_20h20m46s_screenshot.png
+File5[$e]=/media/128GB-v1/Workspace-2/infinity-v4/temegram-video-bridge/OpenStream-player/screenshots/home.jpg
+File6[$e]=/media/128GB-v1/Workspace-2/infinity-v4/temegram-video-bridge/OpenStream-player/screenshots/history.jpg
+File7[$e]=/media/128GB-v1/Workspace-2/infinity-v4/temegram-video-bridge/OpenStream-player/screenshots/downloads.jpg
+File8[$e]=/media/128GB-v1/Workspace-2/infinity-v4/temegram-video-bridge/OpenStream-player/screenshots/details.jpg
+File9[$e]=/media/128GB-v1/Workspace-2/infinity-v4/temegram-video-bridge/OpenStream-player/screenshots/details-more.jpg
+Name1[$e]=.Xresources
+Name10[$e]=search.jpg
+Name2[$e]=34337a07a142a9dbcef96365a4761ac5796da686.png
+Name3[$e]=background.png
+Name4[$e]=240725_20h20m46s_screenshot.png
+Name5[$e]=home.jpg
+Name6[$e]=history.jpg
+Name7[$e]=downloads.jpg
+Name8[$e]=details.jpg
+Name9[$e]=details-more.jpg
 
 [SideBar]
 InformationSplitterSizes=208,245

@@ -272,7 +272,7 @@ hl.window_rule({
 	name = "user_ark_float_dms_fix",
 	match = { class = "^org\\.kde\\.ark$" },
 	float = true,
-	max_size = { 900, 650 },
+	-- no max_size cap: user resizes Ark to any size they want
 })
 
 -- Serein (music player): translucent with background blur, like other

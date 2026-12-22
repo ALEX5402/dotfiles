@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=YT Music
+Name=Aeri
 GenericName=Music Player
 Comment=Native YouTube Music client
 Exec=ytm-rs %u
@@ -8,6 +8,6 @@ Icon=__HOME__/.local/share/ytm-rs/icons/gear.png
 X-ytm-rs-Icon-Copy=true
 Terminal=false
 Categories=AudioVideo;Audio;Player;
-Keywords=youtube;music;player;
+Keywords=youtube;yt;music;player;ytm-rs;
 StartupWMClass=ytm-rs
-MimeType=x-scheme-handler/ytm-rs;
+MimeType=x-scheme-handler/ytm-rs;x-scheme-handler/aeri;
