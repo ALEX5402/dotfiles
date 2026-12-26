@@ -955,5 +955,6 @@
   "matugenSmartMode": false,
   "spotlightSectionViewModes": {
     "apps": "list"
-  }
+  },
+  "displaySnapToEdge": true
 }

@@ -5,8 +5,8 @@
       "id": "auto_640dc5eb",
       "name": "",
       "outputs": {
-        "HDMI-A-1": {
-          "mode": "1920x1080@120.000",
+        "DP-1": {
+          "mode": "1920x1080@179.961",
           "position": {
             "x": 0,
             "y": 0
@@ -15,21 +15,22 @@
           "transform": "Normal",
           "vrr": false,
           "disabled": false,
-          "hyprland": {
-            "vrr": 1
-          }
+          "hyprland": {}
         },
-        "DP-1": {
-          "mode": "1920x1080@179.961",
+        "HDMI-A-1": {
+          "mode": "1920x1080@120.000",
           "position": {
-            "x": 1920,
+            "x": 0,
             "y": 0
           },
           "scale": 1,
           "transform": "Normal",
-          "vrr": false,
+          "vrr": true,
           "disabled": false,
-          "hyprland": {}
+          "hyprland": {
+            "vrr": 1,
+            "disabled": false
+          }
         }
       }
     },
