@@ -58,12 +58,17 @@ hl.bind("SUPER + CTRL + P", hl.dsp.exec_cmd("dms ipc call outputs cycleProfile")
 
 -- === Screenshots + OCR (screenshot-tools.sh; grim/slurp/satty/tesseract) ===
 -- Print/Ctrl+Print were DMS screenshot binds.
--- Super+Shift+S = send window to special workspace (Super+S toggles it).
+-- Super+Shift+S = region screenshot with markup (Super+S toggles the
+-- special/"secret" workspace; Ctrl+Shift+S sends the window there).
+-- Note: Hyprland cannot distinguish left vs right Ctrl (both set the
+-- CTRL modmask), so Ctrl+Shift+S fires from either Ctrl key and is
+-- intercepted before the focused app sees it.
 hl.bind("Print", hl.dsp.exec_cmd(home .. "screenshot-tools.sh ocr region"))
 hl.bind("CTRL + Print", hl.dsp.exec_cmd(home .. "screenshot-tools.sh ocr full"))
 hl.bind("CTRL + SHIFT + Print", hl.dsp.exec_cmd(home .. "screenshot-tools.sh ocr region"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd(home .. "screenshot-tools.sh markup"))
-hl.bind("SUPER + SHIFT + S", hl.dsp.window.move({ workspace = "special", follow = false }))
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd(home .. "screenshot-tools.sh markup region"))
+hl.bind("CTRL + SHIFT + S", hl.dsp.window.move({ workspace = "special", follow = false }))
 hl.bind("SUPER + CTRL + SHIFT + S", hl.dsp.exec_cmd(home .. "screenshot-tools.sh ocr-file"))
 hl.bind("XF86Launch1", hl.dsp.exec_cmd(home .. "screenshot-tools.sh ocr region"))
 hl.bind("CTRL + XF86Launch1", hl.dsp.exec_cmd(home .. "screenshot-tools.sh ocr full"))

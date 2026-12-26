@@ -1,6 +1,12 @@
 [ContextMenu]
 ShowCopyMoveMenu=true
 
+[DetailsMode]
+PreviewSize=32
+
+[ExtractDialog]
+2 screens: Window-Maximized=true
+
 [General]
 ShowFullPathInTitlebar=true
 Version=202

@@ -952,5 +952,8 @@
   "monoFontFamily": "Monospace",
   "displayFontFamily": "JetBrainsMono NF",
   "darkSurfaceStyle": "black",
-  "matugenSmartMode": false
+  "matugenSmartMode": false,
+  "spotlightSectionViewModes": {
+    "apps": "list"
+  }
 }

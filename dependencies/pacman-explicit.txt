@@ -49,6 +49,7 @@ dux-shell
 e2fsprogs
 efibootmgr
 efitools
+emote
 endeavouros-keyring
 endeavouros-mirrorlist
 eos-dracut
@@ -60,6 +61,7 @@ exfatprogs
 eza
 f2fs-tools
 fastfetch
+firefox
 firewall-applet
 firewalld
 fish
@@ -68,6 +70,7 @@ freellmapi-desktop-bin
 git
 glances
 gnome-keyring
+go
 greetd
 grim
 grub
@@ -81,6 +84,7 @@ gvfs-mtp
 gwenview
 haveged
 hdparm
+horizon-launcher-bin
 htop
 hwdetect
 hwinfo
@@ -130,6 +134,7 @@ noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 noto-fonts-extra
+npm
 nss-mdns
 ntfs-3g
 ntp
@@ -163,10 +168,12 @@ rebuild-detector
 reflector
 rsync
 rtkit
+rustdesk
 s-nail
 satty
 sbctl
 sbsigntools
+scrcpy
 sg3_utils
 slurp
 smartmontools

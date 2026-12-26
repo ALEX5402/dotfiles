@@ -51,6 +51,12 @@ hl.config({
 hl.config({
 	render = {
 		use_fp16 = false,
+		-- Color management OFF (user preference, 2026-12-22): fullscreen
+		-- HDR switching made content dim/dark even with compensation,
+		-- so keep the monitor in plain SDR at all times, fullscreen
+		-- included. cm_auto_hdr=0 also stops the panel flipping to HDR.
+		cm_enabled = false,
+		cm_auto_hdr = 0,
 	},
 })
 
@@ -659,6 +665,21 @@ hl.window_rule({
 	size = { 400, 620 },
 })
 
+-- Emote emoji picker (Super+. bind below): Emote is a single-instance
+-- GTK daemon -- first launch starts it silently, later `emote`
+-- invocations create the picker window. Autostart the daemon at
+-- session start so the bind always summons the picker on first press.
+-- The rule floats it at the cursor (Hyprland clamps it on-screen).
+hl.on("hyprland.start", function()
+	hl.exec_cmd("emote")
+end)
+hl.window_rule({
+	name = "user_emote_cursor_float",
+	match = { class = "^(emote|com\\.tomjwatson\\.Emote)$" },
+	float = true,
+	move = "(cursor_x+12) (cursor_y+12)",
+})
+
 -- === Custom binds moved from dms/binds-user.lua (update safety) ===
 -- DMS's keybind editor rewrites binds-user.lua keeping only literal
 -- hl.bind/hl.unbind lines; function-based binds would be destroyed there.
@@ -735,6 +756,14 @@ end, { submap_universal = true })
 hl.bind("SUPER + O", function()
 	hl.plugin.scrolloverview.overview("toggle all")
 end, { submap_universal = true })
+-- Super+.: emoji picker (Emote) at the cursor. `emote` on the running
+-- daemon (autostarted above) creates a fresh picker window, placed by
+-- the user_emote_cursor_float rule; selecting an emoji copies it and
+-- Emote pastes via ydotool on Wayland (not installed: copy still works,
+-- auto-paste needs `sudo pacman -S ydotool` + its daemon).
+hl.bind("SUPER + period", function()
+	hl.exec_cmd("emote")
+end)
 local cast_hidden = {}
 local cast_state_file = cast_home .. ".cast-hidden-state.txt"
 do

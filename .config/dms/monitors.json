@@ -32,6 +32,24 @@
           "hyprland": {}
         }
       }
+    },
+    {
+      "id": "auto_201b30",
+      "name": "",
+      "outputs": {
+        "DP-1": {
+          "mode": "1920x1080@179.961",
+          "position": {
+            "x": 1920,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {}
+        }
+      }
     }
   ]
 }

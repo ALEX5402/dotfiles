@@ -5,5 +5,6 @@ beautysolar-icon-theme
 catppuccin-gtk-theme-mocha
 freebuff-bin
 freellmapi-desktop-bin
+horizon-launcher-bin
 openchamber-arch-bin
 ytm-rs-bin
